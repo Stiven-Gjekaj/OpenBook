@@ -4,7 +4,7 @@ The two EPUB files in this directory are the novel **Soultale: Definitivus**.
 
 **Copyright n1cetry. All rights reserved.**
 
-The MIT licence in [LICENSE](../../../LICENSE) covers the code of OpenBook. It
+The GPL-3.0-or-later licence in [LICENSE](../../../LICENSE) covers the code of OpenBook. It
 does not cover this book. Nothing in this directory is given to you to copy,
 to change, to redistribute, or to make a recording of.
 
@@ -17,4 +17,4 @@ Read the story on Wattpad: https://www.wattpad.com/series/163487
 
 Delete this directory and put your own book in its place. Then name your files
 in `source.files` in [grammar.toml](../grammar.toml). Everything else in the
-repository is yours to use under the MIT licence.
+repository is yours to use under the GPL-3.0-or-later licence.

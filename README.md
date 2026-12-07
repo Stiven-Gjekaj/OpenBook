@@ -18,7 +18,7 @@ _Reads EPUB, separates narration from dialogue, writes one file for each volume_
 
 <p align="center">
   <a href="https://github.com/Stiven-Gjekaj/OpenBook/actions/workflows/ci.yml"><img src="https://github.com/Stiven-Gjekaj/OpenBook/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
-  <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT License"/>
+  <img src="https://img.shields.io/badge/license-GPL--3.0-green?style=flat-square" alt="GPL-3.0 License"/>
 </p>
 
 <p align="center">
@@ -368,7 +368,7 @@ who owns it. See [TERMS.md](TERMS.md).
 
 ## License
 
-MIT. See [LICENSE](LICENSE) for the text, and [TERMS.md](TERMS.md) for the terms
+GPL-3.0-or-later. Each copy and fork must keep this licence and publish its source. See [LICENSE](LICENSE) for the text, and [TERMS.md](TERMS.md) for the terms
 of the project.
 
 <div align="center">
